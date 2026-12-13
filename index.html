@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Chronicle — Personal Essays & Notes</title>
+  <!-- Google Fonts for Editorial Newspaper Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Reading Progress Bar (visible when reading an article) -->
+  <div id="reading-progress"></div>
+
+  <!-- Newspaper Masthead -->
+<!-- Newspaper Masthead -->
+  <header class="masthead">
+    <div class="masthead-meta">
+      <span id="current-edition-date">EDITION NO. 01</span>
+      <span>PERSONAL DISPATCHES & ESSAYS</span>
+      <div class="masthead-right">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle color theme" onclick="toggleTheme()">
+          <span id="theme-icon">☀</span>
+          <span id="theme-label">Light Edition</span>
+        </button>
+      </div>
+    </div>
+    <hr class="double-rule" />
+    <h1 class="site-title" onclick="showHome()">My Writing Space</h1>
+    <p class="site-subtitle">Math, Society, International-Affairs, Books, Music, History, Life, Personal Development</p>
+    <hr class="single-rule" />
+    <nav class="category-nav" id="category-nav">
+      <button class="nav-btn active" data-category="All">All Dispatches</button>
+    </nav>
+    <hr class="double-rule" />
+  </header>
+
+  <!-- Main Newspaper Front Page View -->
+  <main id="home-view" class="container">
+    <!-- Lead Story (Automatically picks your newest post) -->
+    <section id="featured-article" class="featured-section"></section>
+
+    <div class="section-divider">
+      <span>ARCHIVE & RECENT COLUMNS</span>
+    </div>
+
+    <!-- Multi-Column Newspaper Grid -->
+    <section id="articles-grid" class="articles-grid"></section>
+  </main>
+
+  <!-- Medium-Style Full Article Reader View -->
+  <article id="article-view" class="article-reader hidden">
+    <div class="reader-top-bar">
+      <button class="back-btn" onclick="showHome()">← Back to Front Page</button>
+      <span id="reader-meta-top" class="mono-label"></span>
+    </div>
+
+    <header class="reader-header">
+      <span id="reader-category" class="category-tag"></span>
+      <h1 id="reader-title" class="reader-title"></h1>
+      <p id="reader-subtitle" class="reader-subtitle"></p>
+      <div class="author-byline">
+        <div class="author-avatar">
+          Y
+        </div>
+        <div>
+          <div class="author-name">Written by Yashvardhan Kothari</div>
+          <div id="reader-date-readtime" class="author-meta"></div>
+        </div>
+      </div>
+    </header>
+
+    <figure id="reader-hero-figure" class="reader-hero-figure">
+      <img id="reader-hero-img" src="" alt="" />
+      <figcaption id="reader-hero-caption"></figcaption>
+    </figure>
+
+    <!-- Medium-style Article Body Content -->
+    <div id="reader-body" class="reader-body"></div>
+
+    <footer class="reader-footer">
+      <hr class="ornament-rule" />
+      <button class="back-btn" onclick="showHome()">← Return to All Articles</button>
+    </footer>
+  </article>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <hr class="double-rule" />
+      <h3>Before you leave, take a thought with you.</h3>
+
+  <p>
+    The world is too interesting to observe without questioning,
+    too complex to understand without listening, and too vast
+    to explore without curiosity.
+  </p>
+  <p>
+    Read beyond the headlines. Think beyond the obvious.
+  </p>
+  </footer>
+
+  <!-- Load posts first, then app logic -->
+  <script src="posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
