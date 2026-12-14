@@ -3,7 +3,7 @@ registerPost({
   title: "India at the Crossroads of a New World Order",
   subtitle: "Economic ambition, strategic autonomy, and the pursuit of indigenous defence capabilities.",
   category: "Geopolitics",
-  date: "December 14, 2026",
+  date: "December 13, 2026",
   coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/3.png",
   coverCaption: "India's growing role in shaping the emerging global order.",
 

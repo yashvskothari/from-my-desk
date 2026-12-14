@@ -3,7 +3,7 @@ registerPost({
   title: "Are We Educated, or Just Qualified?",
   subtitle: "The uncomfortable difference between earning a degree and developing a mind.",
   category: "Education",
-  date: "December 14, 2026",
+  date: "December 12, 2026",
   coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/2.png",
   coverCaption: "A reflection on the difference between academic qualifications and genuine education.",
 

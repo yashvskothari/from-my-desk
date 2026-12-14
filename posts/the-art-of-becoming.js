@@ -3,7 +3,7 @@ registerPost({
   title: "The Art of Becoming: Why We Are Always in a Hurry to Be Someone",
   subtitle: "Isn't it the greatest irony of modern life that we spend so much time trying to become someone that we forget to understand who we already are.",
   category: "Personal Growth",
-  date: "December 14, 2026",
+  date: "December 11, 2026",
   coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/1.jpg",
   coverCaption: "A reflection on ambition, identity, self-discovery, and learning to appreciate the present.",
 

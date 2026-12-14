@@ -6,7 +6,8 @@
  * keep the order they have in this list.
  */
 const POST_FILES = [
+  "when-india-stood-with-the-world",
   "india-at-the-crossroads-of-a-new-world-order",
-  "the-art-of-becoming",
   "are-we-educated-or-just-qualified",
+  "the-art-of-becoming",
 ];
