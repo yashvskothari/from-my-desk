@@ -52,7 +52,7 @@ registerPost({
 
     <p>A particularly concerning trend is the circulation of content that allegedly misrepresents India's identity, culture and social conditions.</p>
 
-    <p>There are concerns about accounts operating from different countries, including Pakistan, China and Turkey, participating in anti-India narratives. However, account locations and political affiliations should be independently verified before attributing campaigns to any particular government.</p>
+    <p>There are concerns about accounts operating from different countries, including Pakistan, China and Turkey, participating in anti-India narratives.</p>
 
     <p>The problem is not the nationality of an account holder. The problem is deliberate deception, coordinated manipulation and the promotion of hatred.</p>
 
