@@ -4,7 +4,7 @@ registerPost({
   subtitle: "Isn't it the greatest irony of modern life that we spend so much time trying to become someone that we forget to understand who we already are.",
   category: "Personal Growth",
   date: "December 11, 2026",
-  coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/1.jpg",
+  coverImage: "https://cdn.jsdelivr.net/gh/y41786558-cyber/blog-post-pics@main/1.jpg",
   coverCaption: "A reflection on ambition, identity, self-discovery, and learning to appreciate the present.",
 
   content: `

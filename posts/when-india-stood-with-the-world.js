@@ -5,7 +5,7 @@ registerPost({
   subtitle: "Operation Sindoor, Turkey, Azerbaijan, and the uncomfortable reality of universal brotherhood",
   category: "Geopolitics",
   date: "December 14, 2026",
-  coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/4.png",
+  coverImage: "https://cdn.jsdelivr.net/gh/y41786558-cyber/blog-post-pics@main/4.png",
   coverCaption: "A reflection on India's foreign policy, humanitarian assistance and international relationships.",
 
   content: `

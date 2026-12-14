@@ -4,7 +4,7 @@ registerPost({
   subtitle: "Economic ambition, strategic autonomy, and the pursuit of indigenous defence capabilities.",
   category: "Geopolitics",
   date: "December 13, 2026",
-  coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/3.png",
+  coverImage: "https://cdn.jsdelivr.net/gh/y41786558-cyber/blog-post-pics@main/3.png",
   coverCaption: "India's growing role in shaping the emerging global order.",
 
   content: `

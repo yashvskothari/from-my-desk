@@ -4,7 +4,7 @@ registerPost({
   subtitle: "The uncomfortable difference between earning a degree and developing a mind.",
   category: "Education",
   date: "December 12, 2026",
-  coverImage: "https://cdn.jsdelivr.net/gh/yashvskothari/from-my-desk-pics@main/2.png",
+  coverImage: "https://cdn.jsdelivr.net/gh/y41786558-cyber/blog-post-pics@main/2.png",
   coverCaption: "A reflection on the difference between academic qualifications and genuine education.",
 
   content: `
