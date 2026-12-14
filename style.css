@@ -1158,3 +1158,20 @@ html.cursor-on .compass-cursor {
     transition: none !important;
   }
 }
+
+/* Medium Profile Link */
+.site-footer a {
+  display: inline-block;
+  color: var(--accent, #b65f45);
+  font-family: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.site-footer a:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
