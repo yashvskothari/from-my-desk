@@ -6,6 +6,7 @@
  * keep the order they have in this list.
  */
 const POST_FILES = [
+  "the-chip-war",
   "the-price-of-indias-rise",
   "when-india-stood-with-the-world",
   "india-at-the-crossroads-of-a-new-world-order",
